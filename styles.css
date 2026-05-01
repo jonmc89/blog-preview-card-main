@@ -17,17 +17,17 @@
 
 /* || Typography */
 
-.subject-pill,
+.subject-container,
 .published-text {
     font-size: 0.75rem;
 }
 
-.subject-pill,
+.subject-container,
 .header-link {
     font-weight: 700;
 }
 
-.subject-pill,
+.subject-container,
 .header-link,
 .published-text,
 .author-name {
@@ -104,7 +104,7 @@ main {
     margin-block-end: 1.5rem;
 }
 
-.subject-pill {
+.subject-container {
     padding: 0.4rem 0.75rem;
     background-color: var(--yellow);
     border: 0;
