@@ -28,19 +28,20 @@ h1 {
 }
 
 .subject-pill,
-h1,
+.header-link,
 .published-text,
 .author-name {
     color: var(--grey-950);
 }
 
-h1 {
+.header-link {
+    text-decoration: none;
     font-size: 1.25rem;
     cursor: pointer;
     transition: color 0.2s ease-in-out;
 }
 
-h1:hover {
+.header-link:hover {
     color: var(--yellow);
 }
 
